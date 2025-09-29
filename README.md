@@ -10,14 +10,6 @@ https://github.com/WilsonNet/nvimrc - Neovim
 
 https://github.com/WilsonNet/.dotfiles - My dotfiles
 
-Most of the stuff here is from tutorials that I follow along, there are very few projects that were made by me from scratch.
-
-
-## Studying Right Now
-- TypeScript
-- Linux 
-- Golang
-
 ## Hobbies outside coding
 
 - Learning Japanese
