@@ -10,6 +10,10 @@ https://github.com/WilsonNet/nvimrc - Neovim
 
 https://github.com/WilsonNet/.dotfiles - My dotfiles
 
+## Check out my new game
+
+https://github.com/WilsonNet/golpe
+
 ## Hobbies outside coding
 
 - Learning Japanese
