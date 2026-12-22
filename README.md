@@ -17,7 +17,7 @@ https://golpe.quest
 https://github.com/WilsonNet/golpe
 
 ## Droid Sentence Miner
-The best sentence miner I've ever used (not because I'm biased). It was based on Game Sentence Miner, it has support for Yomitan Dictionaries, manga reader, video player with autosubsync and subs2srs style sentence mining. Also an e-reader for epubs and a full on public library with hundreds of book.
+The best sentence miner I've ever used (not because I'm biased). It was based on Game Sentence Miner, it has support for Yomitan Dictionaries, manga reader, video player with autosubsync and subs2srs style sentence mining. Also an e-reader for epubs and a full on public library with hundreds of book. One of the coolest features it is that it can repair speaker audio so you can sentence mine from DroidDeck, so all your steam VNs are sentence mineable from your Android Tablet.
 
 https://github.com/WilsonNet/droid-sentence-miner
 
