@@ -2,18 +2,24 @@
 
 Hello, I'm Wilson, hope you enjoy your stay!
 
-## About my Github
+## My Projects
 
-My configs:
+### My configs:
 
 https://github.com/WilsonNet/nvimrc - Neovim
 
 https://github.com/WilsonNet/.dotfiles - My dotfiles
 
-## Check out my new game
+## My Online Browser Game
+Its a 2d platform brawler with multiplayer, you can play against bot or share a link to play against other humans, for now I only have Brazilian servers, but one day I will pay for other regions. But feel free to try it, there is a lan client for self hosting also, the game is awesome.
 https://golpe.quest
 
 https://github.com/WilsonNet/golpe
+
+## Droid Sentence Miner
+The best sentence miner I've ever used (not because I'm biased). It was based on Game Sentence Miner, it has support for Yomitan Dictionaries, manga reader, video player with autosubsync and subs2srs style sentence mining. Also an e-reader for epubs and a full on public library with hundreds of book.
+
+https://github.com/WilsonNet/droid-sentence-miner
 
 ## Hobbies outside coding
 
