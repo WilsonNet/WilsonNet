@@ -1,14 +1,10 @@
 # Welcome to my Github Profile
 
 Hello, I'm Wilson, hope you enjoy your stay!
+Check out my projects:
 
-## My Projects
 
-### My configs:
 
-https://github.com/WilsonNet/nvimrc - Neovim
-
-https://github.com/WilsonNet/.dotfiles - My dotfiles
 
 ## My Online Browser Game
 Its a 2d platform brawler with multiplayer, you can play against bot or share a link to play against other humans, for now I only have Brazilian servers, but one day I will pay for other regions. But feel free to try it, there is a lan client for self hosting also, the game is awesome.
@@ -22,7 +18,7 @@ The best sentence miner I've ever used (not because I'm biased). It was based on
 
 https://github.com/WilsonNet/droid-sentence-miner
 
-### Japanese Monolingual Dictionary - Supaidex
+## Japanese Monolingual Dictionary - Supaidex
 This is an Yomitan dictionary that is open source, each is entirely monolingual and has learner friendly definitions. It was generated using [Jitendex](https://jitendex.org/) as a reference. It became my favorite Japanese monolingual dictionary because it is the one I can actually understand.
 
 There is a pretty cool web Frontend for it also, it even has word of the day:
@@ -30,7 +26,11 @@ https://wilsonnet.github.io/supaidex/
 
 https://github.com/WilsonNet/supaidex
 
+## My configs:
 
+https://github.com/WilsonNet/nvimrc - Neovim
+
+https://github.com/WilsonNet/.dotfiles - My dotfiles
 
 ## Hobbies outside coding
 
