@@ -28,6 +28,7 @@ https://github.com/WilsonNet/supaidex
 
 ## Vinland UI - An UI Framework Built For Odin
 This is one of my coolest projects, a full UI framework for Odin, it makes building desktop apps a breeze, you get Odin's performance and fast compile time, and a code that is easy to read.
+It also includes a CLI that agents can interact with your application and a skill, so AIs can easily build something.
 
 https://github.com/WilsonNet/vinland-ui
 
