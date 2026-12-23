@@ -7,7 +7,7 @@ Check out my projects:
 
 
 ## My Online Browser Game
-Its a 2d platform brawler with multiplayer, you can play against bot or share a link to play against other humans, for now I only have Brazilian servers, but one day I will pay for other regions. But feel free to try it, there is a lan client for self hosting also, the game is awesome.
+Its a 2d platform brawler with multiplayer, you can play against bot or share a link to play against other humans, for now I only have Brazilian servers. But feel free to try it, there is a lan client for self hosting also, the game is awesome.
 
 https://golpe.quest
 
