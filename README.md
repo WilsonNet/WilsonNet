@@ -26,6 +26,13 @@ https://wilsonnet.github.io/supaidex/
 
 https://github.com/WilsonNet/supaidex
 
+## Vinland UI - An UI Framework Built For Odin
+This is one of my coolest projects, a full UI framework for Odin, it makes building desktop apps a breeze, you get Odin's performance and fast compile time, and a code that is easy to read.
+
+https://github.com/WilsonNet/vinland-ui
+https://wilsonnet.github.io/vinland-ui/
+
+
 ## My configs:
 
 https://github.com/WilsonNet/nvimrc - Neovim
